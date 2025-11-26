@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "yekanx";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../public/fonts/iryekanx/IRANYekanXFaNum-Light.woff") format("woff");
+}
+
+@font-face {
+  font-family: "yekanx";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../public/fonts/iryekanx/IRANYekanXFaNum-Regular.woff")
+    format("woff");
+}
+
+@font-face {
+  font-family: "yekanx";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../public/fonts/iryekanx/IRANYekanXFaNum-Medium.woff")
+    format("woff");
+}
+
+@font-face {
+  font-family: "yekanx";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../public/fonts/iryekanx/IRANYekanXFaNum-Bold.woff") format("woff");
+}
+
+html,
+body {
+  background-color: #110f15;
+  font-family: "yekanx", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+
+.rtl {
+  direction: rtl;
+}
+
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
